@@ -1,0 +1,50 @@
+<center>
+    <h1 >onkeyup Event</h1>
+    <input id="onkey" onkeyup="keyup()" type="text" placeholder="Enter Your Name">
+    <h3 id="value1">Output</h3>
+</center>
+    <h1>onChange</h1>
+    <input id="change" onchange="change()" type="text" placeholder="Enter Your Name">
+    <h3 id="value2">Output</h3>
+<center>
+    <h1>onMouseover</h1>
+    <div id="value3" onmouseover="mouseover()">This is onMouseover Event</div>
+</center>
+    <h1>onMouseOut</h1>
+    <div class="value4" onmouseout="mouseout()">This is onMouseout Event</div>
+
+<script>
+
+    var key=document.getElementById("onkey");
+    var value1=document.getElementById("value1");
+
+    function keyup()
+    {
+        value1.textContent=key.value
+    }
+
+    var input= document.querySelector("#change");
+    var value2= document.querySelector("#value2");
+
+    function change()
+    {
+        value2.textContent=input.value
+    }
+
+    var value3=document.querySelector("#value3")
+    function mouseover()
+    {
+        value3.style.color="white"
+        value3.style.backgroundColor="purple"
+        value3.textContent="Hello!!!"  
+    }
+
+    var value4=document.querySelector(".value4")
+    function mouseout()
+    {
+        value4.style.color="white"
+        value4.style.backgroundColor="purple"
+        value4.textContent="Hello!!!"  
+    }
+
+</script>

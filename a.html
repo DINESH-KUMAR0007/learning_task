@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+        .container {
+            width: 350px;
+            margin: 40px auto;
+            background: #fff;
+            border: 3px solid #1E90FF;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input:focus {
+            border-color: #1E90FF;
+            outline: none;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #FF4500;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #e63900;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 id="title">Registration</h2>
+        <form id="regForm">
+            <input type="text" id="name" placeholder="Name *" onfocus="highlight(this)" onkeypress="keyPressEvent(event)">
+            <input type="email" id="email" placeholder="Email *" onchange="emailChanged()">
+            <input type="password" id="password" placeholder="Password *">
+            <input type="password" id="cpassword" placeholder="Confirm password *">
+            <input type="text" id="city" placeholder="City">
+            <input type="text" id="postal" placeholder="Postal code">
+            <button type="submit">SUBMIT</button>
+        </form>
+    </div>
+
+    <script>
+        // Onfocus event
+        function highlight(field) {
+            field.style.backgroundColor = "#e6f7ff";
+        }
+
+        // Onchange event
+        function emailChanged() {
+            alert("Email field value changed!");
+        }
+
+        // Onkeypress event
+        function keyPressEvent(event) {
+            console.log("Key pressed: " + event.key);
+        }
+
+        // Onsubmit event
+        document.getElementById("regForm").onsubmit = function(e) {
+            e.preventDefault();
+            alert("Form submitted successfully!");
+        };
+
+        // Onmouseover event
+        document.getElementById("title").onmouseover = function() {
+            this.style.color = "red";
+        };
+    </script>
+</body>
+</html>

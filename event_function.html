@@ -1,0 +1,11 @@
+<h1 id="result">Name</h1>
+<button onclick="update(event)">john</button>
+<button onclick="update(event)">jack</button>
+<button onclick="update(event)">rose</button>
+<script>
+    var result=document.getElementById('result');
+
+    function update(e){
+        result.textContent=e.target.textContent
+    }
+</script>

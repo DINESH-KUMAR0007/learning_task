@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toggle Box Style</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+    }
+    div{
+      height: 100px;
+      width: 20%;
+      background-color: rgb(27, 52, 111);
+      color: white;
+      border-radius: 10px;
+      box-shadow: 2px 2px 5px rgb(67, 60, 134);
+      margin-bottom: 1rem;
+      padding: 1rem;
+      transition: all 0.5s ease;
+    }
+    .widthmax{
+      width: 100%;
+      background-color: rgb(160, 23, 64);
+    }
+    button {
+      height: 50px;
+      width: 100px;
+      background-color: rgb(23, 64, 160);
+      color: white;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 2px 2px 5px rgb(67, 60, 134);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="box">Color changes when you click the button</div>
+  <button onclick="toggleBox()" oncontextmenu="change()">Click</button>
+
+  <script>
+    var box=document.getElementById("box")
+
+    function toggleBox()
+     {
+      box.setAttribute("class","widthmax")
+    }
+    function change(){
+      box.removeAttribute("class","widthmax")
+    }
+  </script>
+
+</body>
+</html>
